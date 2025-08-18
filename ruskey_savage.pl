@@ -89,7 +89,7 @@ is_matching_maximal(Matching, [Edge|Rest]):-
     \+ disjoint_from_all(Edge, Matching),
     is_matching_maximal(Matching, Rest).
 
-% maximal_matching(+Edges, -M) :- najde jedno maximální párování hrany
+% maximal_matching(+Edges, -M) :- najde maximální párování hrany
 maximal_matching(Edges, M):-
     find_matching(Edges, [], [], M),
     is_matching_maximal(M, Edges).
